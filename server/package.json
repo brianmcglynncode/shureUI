@@ -1,0 +1,26 @@
+{
+  "name": "shure-mxw-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "mock": "node mock-shure-device.js",
+    "dev": "node mock-shure-device.js & node index.js"
+  },
+  "keywords": [
+    "shure",
+    "mxw",
+    "microphone",
+    "control"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Node.js backend for SHURE MXW Control",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
